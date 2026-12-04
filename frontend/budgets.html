@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Budgets – SpendWise</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/theme.js"></script>
+</head>
+<body data-app data-page="budgets" data-title="Budgets">
+  <div id="content" class="content">
+    <div class="page-head">
+      <div><h1>Budgets</h1><p>Set monthly and category budgets and stay on track.</p></div>
+      <div class="actions">
+        <div class="field"><label class="sr-only" for="month">Month</label><input type="month" id="month"></div>
+        <button class="btn" id="add-btn"><span data-icon="plus"></span> Set budget</button>
+      </div>
+    </div>
+    <div class="alerts" id="alerts"></div>
+    <div class="grid stats" id="overall"></div>
+    <div class="grid dash">
+      <section class="card"><div class="card-head"><h2 class="card-title">Your budgets</h2></div><div id="list"></div></section>
+      <section class="card">
+        <div class="card-head"><h2 class="card-title"><span data-icon="zap" style="color:var(--primary)"></span> Suggested budgets</h2></div>
+        <p class="muted" style="font-size:.88rem;margin-bottom:10px">Based on your average spending over the previous three months, plus a 5% buffer.</p>
+        <div id="suggestions"></div>
+      </section>
+    </div>
+  </div>
+  <script src="js/common.js"></script>
+  <script src="js/budgets.js"></script>
+</body>
+</html>

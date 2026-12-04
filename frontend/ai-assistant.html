@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AI Assistant – SpendWise</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/theme.js"></script>
+</head>
+<body data-app data-page="ai-assistant" data-title="AI Assistant">
+  <div id="content" class="content">
+    <div class="page-head">
+      <div><h1>AI financial assistant</h1><p>Ask questions about your money, get insights and forecasts.</p></div>
+      <div class="actions"><div class="field"><label class="sr-only" for="month">Month</label><input type="month" id="month"></div></div>
+    </div>
+    <div class="grid dash">
+      <section class="card chat">
+        <div class="chat-log" id="log" aria-live="polite"></div>
+        <div class="chips" id="chips"></div>
+        <form class="chat-form" id="chat-form">
+          <label class="sr-only" for="msg">Your question</label>
+          <input class="input" id="msg" maxlength="500" autocomplete="off" placeholder="Ask e.g. How much did I spend this month?">
+          <button class="btn" type="submit" id="send"><span data-icon="send"></span><span class="sr-only">Send</span></button>
+        </form>
+      </section>
+      <div style="display:grid;gap:16px;align-content:start">
+        <section class="card">
+          <div class="card-head"><h2 class="card-title">Spending forecast</h2></div>
+          <div id="forecast"><div class="skeleton"></div></div>
+        </section>
+        <section class="card">
+          <div class="card-head"><h2 class="card-title"><span data-icon="zap" style="color:var(--primary)"></span> Insights &amp; saving tips</h2></div>
+          <div id="insights"><div class="skeleton"></div></div>
+        </section>
+        <section class="card">
+          <div class="card-head"><h2 class="card-title">Smart categorization</h2></div>
+          <form id="cat-form"><div class="inline-row"><div class="field"><label class="sr-only" for="cat-in">Transaction description</label><input id="cat-in" class="input" maxlength="200" placeholder="e.g. Uber to airport"></div><button class="btn ghost" type="submit">Suggest</button></div></form>
+          <div id="cat-result" class="ai-tag" style="margin-top:10px"></div>
+        </section>
+      </div>
+    </div>
+  </div>
+  <script src="js/common.js"></script>
+  <script src="js/ai.js"></script>
+</body>
+</html>

@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Reports – SpendWise</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/theme.js"></script>
+</head>
+<body data-app data-page="reports" data-title="Reports &amp; Analytics">
+  <div id="content" class="content">
+    <div class="page-head">
+      <div><h1>Reports &amp; analytics</h1><p>Understand your spending and savings over time.</p></div>
+      <div class="actions">
+        <div class="field"><label class="sr-only" for="month">Month</label><input type="month" id="month"></div>
+        <div class="field" id="year-wrap" hidden><label class="sr-only" for="year">Year</label><select id="year"></select></div>
+        <button class="btn ghost" id="csv-btn"><span data-icon="download"></span> Download CSV</button>
+      </div>
+    </div>
+    <div class="tabs" role="tablist" id="tabs" style="margin-bottom:16px">
+      <button class="tab active" data-period="daily" role="tab">Daily</button>
+      <button class="tab" data-period="weekly" role="tab">Weekly</button>
+      <button class="tab" data-period="monthly" role="tab">Monthly</button>
+      <button class="tab" data-period="yearly" role="tab">Yearly</button>
+    </div>
+    <div class="grid stats" id="stats"></div>
+    <div class="grid two">
+      <section class="card"><div class="card-head"><h2 class="card-title" id="main-title">Trend</h2></div><div class="chart-box"><canvas id="main-chart" role="img" aria-label="Report chart"></canvas></div></section>
+      <section class="card"><div class="card-head"><h2 class="card-title">Category-wise spending</h2></div><div class="chart-box" id="cat-box"><canvas id="cat-chart" role="img" aria-label="Spending by category chart"></canvas></div></section>
+    </div>
+    <section class="card"><div class="card-head"><h2 class="card-title" id="table-title">Breakdown</h2></div><div id="table"></div></section>
+    <section class="card" style="margin-top:16px"><div class="card-head"><h2 class="card-title">Category analysis</h2></div><div id="cat-table"></div></section>
+  </div>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.3/dist/chart.umd.min.js"></script>
+  <script src="js/common.js"></script>
+  <script src="js/reports.js"></script>
+</body>
+</html>

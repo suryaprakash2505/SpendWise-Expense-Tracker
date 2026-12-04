@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>SpendWise – AI-Powered Expense Tracker</title>
+  <meta name="description" content="Track income and expenses, set budgets, see where your money goes and get AI-powered financial insights.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/theme.js"></script>
+</head>
+<body>
+  <header class="l-nav" id="l-nav">
+    <div class="wrap">
+      <a class="brand" href="index.html"><span class="brand-mark" data-icon="wallet"></span>SpendWise</a>
+      <nav class="l-links" aria-label="Primary">
+        <a class="link" href="#features">Features</a>
+        <a class="link" href="#ai">AI assistant</a>
+        <a class="link" href="#how">How it works</a>
+      </nav>
+      <div class="l-cta">
+        <button class="icon-btn" data-theme-toggle></button>
+        <a class="btn ghost" href="login.html">Log in</a>
+        <a class="btn" href="register.html">Get started free</a>
+      </div>
+      <button class="icon-btn l-burger" id="l-burger" aria-label="Toggle menu"><span data-icon="menu"></span></button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="wrap">
+        <div>
+          <span class="pill"><span data-icon="zap"></span> AI-powered money management</span>
+          <h1>Know where every rupee goes — <em>and where it should go next.</em></h1>
+          <p class="lead">SpendWise tracks your income and expenses, keeps you on budget and uses AI to spot patterns, predict next month's spending and suggest practical ways to save.</p>
+          <div class="cta">
+            <a class="btn" href="register.html">Create free account</a>
+            <a class="btn ghost" href="login.html">Log in</a>
+          </div>
+          <div class="hero-proof">
+            <span><span data-icon="check"></span> Free to start</span>
+            <span><span data-icon="shield"></span> Encrypted passwords</span>
+            <span><span data-icon="moon"></span> Light &amp; dark mode</span>
+          </div>
+        </div>
+        <div class="mock" aria-hidden="true">
+          <div class="mock-row">
+            <div class="mock-stat"><small>Balance</small><b>₹1,24,500</b></div>
+            <div class="mock-stat"><small>Income</small><b class="income-text">₹85,000</b></div>
+            <div class="mock-stat"><small>Expenses</small><b class="expense-text">₹41,250</b></div>
+          </div>
+          <div class="mock-bars">
+            <div><i style="height:55%"></i><i style="height:38%"></i></div>
+            <div><i style="height:62%"></i><i style="height:48%"></i></div>
+            <div><i style="height:48%"></i><i style="height:52%"></i></div>
+            <div><i style="height:70%"></i><i style="height:40%"></i></div>
+            <div><i style="height:66%"></i><i style="height:58%"></i></div>
+            <div><i style="height:84%"></i><i style="height:46%"></i></div>
+          </div>
+          <div class="mock-ai"><span data-icon="zap"></span><span>Food is 32% of your spending. Cooking at home twice more a week could save about ₹2,400 a month.</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section alt" id="features">
+      <div class="wrap">
+        <div class="section-head">
+          <h2>Everything you need to stay in control</h2>
+          <p>A complete personal-finance toolkit in one clean dashboard that works on any device.</p>
+        </div>
+        <div class="features">
+          <article class="card feature"><div class="stat-icon expense"><span data-icon="down"></span></div><h3>Expense tracking</h3><p>Log expenses in seconds with categories, payment methods and notes. Search and filter your full history.</p></article>
+          <article class="card feature"><div class="stat-icon income"><span data-icon="up"></span></div><h3>Income management</h3><p>Record salary, freelancing, business and investment income and see your cash flow at a glance.</p></article>
+          <article class="card feature"><div class="stat-icon warn"><span data-icon="target"></span></div><h3>Smart budgets</h3><p>Set monthly and category budgets, watch progress bars fill and get alerts before you overspend.</p></article>
+          <article class="card feature"><div class="stat-icon"><span data-icon="pie"></span></div><h3>Visual reports</h3><p>Interactive charts for daily, weekly, monthly and yearly trends, with one-click CSV downloads.</p></article>
+          <article class="card feature"><div class="stat-icon"><span data-icon="piggy"></span></div><h3>Savings analysis</h3><p>Understand your savings rate and compare income against spending month by month.</p></article>
+          <article class="card feature"><div class="stat-icon"><span data-icon="shield"></span></div><h3>Private &amp; secure</h3><p>Passwords are hashed with bcrypt, sessions use JWT, and your data is only ever visible to you.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="ai">
+      <div class="wrap ai-grid">
+        <div>
+          <span class="pill"><span data-icon="zap"></span> Meet your AI assistant</span>
+          <h2 style="font-size:clamp(1.6rem,3.6vw,2.4rem)">Ask your money questions in plain English</h2>
+          <p class="muted" style="margin-top:12px">"How much did I spend this month?" "Compare with last month." "How can I cut my expenses?" Totals are always calculated by the app, so the numbers you see are exact.</p>
+          <ul>
+            <li><span data-icon="check"></span><span><b>Smart categorization</b> – type "Swiggy dinner" and the category is filled in for you.</span></li>
+            <li><span data-icon="check"></span><span><b>Spending analysis &amp; saving tips</b> – see where you spend most and how to trim it.</span></li>
+            <li><span data-icon="check"></span><span><b>Budget suggestions &amp; alerts</b> – based on your own history, with warnings before you overspend.</span></li>
+            <li><span data-icon="check"></span><span><b>Expense prediction</b> – an estimate of this month's total based on your pace.</span></li>
+          </ul>
+        </div>
+        <div class="card">
+          <div class="chat-log" style="padding:0">
+            <div class="msg user">What is my highest expense category?</div>
+            <div class="msg bot">Your highest expense category in this month is Food at ₹13,200, 32% of your spending.</div>
+            <div class="msg user">How can I reduce my expenses?</div>
+            <div class="msg bot">• Plan weekly meals and cook at home more often.<br>• Review subscriptions and pause the ones you rarely use.<br>• Set a Shopping budget of ₹5,000.</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section alt" id="how">
+      <div class="wrap">
+        <div class="section-head"><h2>Up and running in three steps</h2></div>
+        <div class="features">
+          <article class="card feature"><div class="stat-icon">1</div><h3>Create your account</h3><p>Sign up with your email — it takes under a minute.</p></article>
+          <article class="card feature"><div class="stat-icon">2</div><h3>Add transactions</h3><p>Log income and expenses; the AI suggests categories as you type.</p></article>
+          <article class="card feature"><div class="stat-icon">3</div><h3>Get insights</h3><p>Open your dashboard for charts, budget progress and AI recommendations.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="wrap">
+        <div class="cta-band">
+          <h2>Take control of your finances today</h2>
+          <p>Join SpendWise and turn everyday spending into clear, actionable insight.</p>
+          <a class="btn" href="register.html">Get started free</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap">
+      <div class="footer-grid">
+        <div>
+          <a class="brand" href="index.html" style="padding:0 0 10px"><span class="brand-mark" data-icon="wallet"></span>SpendWise</a>
+          <p class="muted" style="max-width:320px">Smart, simple and private personal finance tracking.</p>
+        </div>
+        <div><h4>Product</h4><a href="#features">Features</a><a href="#ai">AI assistant</a><a href="#how">How it works</a></div>
+        <div><h4>Account</h4><a href="login.html">Log in</a><a href="register.html">Sign up</a><a href="dashboard.html">Dashboard</a></div>
+        <div><h4>Help</h4><a href="#features">FAQ</a><a href="mailto:support@spendwise.example">Contact</a><a href="#features">Privacy</a></div>
+      </div>
+      <p class="copy">© <span id="year"></span> SpendWise. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="js/common.js"></script>
+  <script src="js/landing.js"></script>
+</body>
+</html>

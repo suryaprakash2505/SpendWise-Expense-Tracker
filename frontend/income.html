@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Income – SpendWise</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/theme.js"></script>
+</head>
+<body data-app data-page="income" data-title="Income" data-kind="income">
+  <div id="content" class="content">
+    <div class="page-head">
+      <div><h1>Income</h1><p>Record and review every source of income.</p></div>
+      <div class="actions"><button class="btn" id="add-btn"><span data-icon="plus"></span> Add income</button></div>
+    </div>
+    <div class="grid stats" id="summary"></div>
+    <section class="card">
+      <div class="toolbar">
+        <div class="search field"><span data-icon="search"></span><input type="search" id="f-search" placeholder="Search income…" aria-label="Search income"></div>
+        <div class="field"><select id="f-category" aria-label="Filter by source"></select></div>
+        <div class="field"><select id="f-payment" aria-label="Filter by payment method"></select></div>
+        <div class="field"><input type="date" id="f-from" aria-label="From date"></div>
+        <div class="field"><input type="date" id="f-to" aria-label="To date"></div>
+        <button class="btn ghost" id="f-clear">Clear filters</button>
+      </div>
+      <div id="list"></div>
+      <div class="pagination" id="pager"></div>
+    </section>
+  </div>
+  <script src="js/common.js"></script>
+  <script src="js/transactions.js"></script>
+</body>
+</html>

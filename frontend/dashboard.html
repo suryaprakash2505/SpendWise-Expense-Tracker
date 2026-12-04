@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Dashboard – SpendWise</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/theme.js"></script>
+</head>
+<body data-app data-page="dashboard" data-title="Dashboard">
+  <div id="content" class="content">
+    <div class="page-head">
+      <div><h1>Hello, <span id="greet-name"></span> 👋</h1><p>Here's your financial overview.</p></div>
+      <div class="actions">
+        <div class="field"><label class="sr-only" for="month">Month</label><input type="month" id="month"></div>
+        <a class="btn" href="expenses.html?add=1"><span data-icon="plus"></span> Add expense</a>
+      </div>
+    </div>
+
+    <div class="alerts" id="alerts"></div>
+
+    <div class="grid stats" id="stats"></div>
+
+    <div class="grid dash">
+      <section class="card">
+        <div class="card-head"><h2 class="card-title">Income vs expenses</h2><span class="muted" style="font-size:.85rem">Last 6 months</span></div>
+        <div class="chart-box"><canvas id="trend-chart" role="img" aria-label="Monthly income versus expenses bar chart"></canvas></div>
+      </section>
+      <section class="card">
+        <div class="card-head"><h2 class="card-title">Spending by category</h2></div>
+        <div class="chart-box" id="cat-box"><canvas id="cat-chart" role="img" aria-label="Category-wise expense pie chart"></canvas></div>
+      </section>
+    </div>
+
+    <div class="grid two">
+      <section class="card">
+        <div class="card-head"><h2 class="card-title">Recent transactions</h2><a href="expenses.html" class="btn ghost sm">View all</a></div>
+        <div class="tx-list" id="recent"></div>
+      </section>
+      <div style="display:grid;gap:16px;align-content:start">
+        <section class="card">
+          <div class="card-head"><h2 class="card-title">Budget progress</h2><a href="budgets.html" class="btn ghost sm">Manage</a></div>
+          <div id="budgets"></div>
+        </section>
+        <section class="card">
+          <div class="card-head"><h2 class="card-title"><span data-icon="zap" style="color:var(--primary)"></span> AI insights</h2><button class="btn ghost sm" id="refresh-ai"><span data-icon="refresh"></span> Refresh</button></div>
+          <div id="insights"></div>
+        </section>
+      </div>
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.3/dist/chart.umd.min.js"></script>
+  <script src="js/common.js"></script>
+  <script src="js/dashboard.js"></script>
+</body>
+</html>
